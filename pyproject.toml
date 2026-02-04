@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "gitforensics"
+version = "1.0.0"
+description = "Git Commit Forensics for Supply Chain Security — detect suspicious patterns in git history"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Kris Kimmerle"}]
+keywords = ["git", "security", "supply-chain", "forensics", "commit-analysis", "backdoor-detection", "typosquatting", "code-review"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Security",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+
+[project.urls]
+Homepage = "https://github.com/kriskimmerle/gitforensics"
+Issues = "https://github.com/kriskimmerle/gitforensics/issues"
+
+[project.scripts]
+gitforensics = "gitforensics:main"
+
+[tool.setuptools]
+py-modules = ["gitforensics"]
